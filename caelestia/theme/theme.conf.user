@@ -1,0 +1,5 @@
+[General]
+HeaderText="既见君子"
+Locale="zh_CN"
+DateFormat="yyyy年M月d日 dddd"
+AccentColor="#92d0db"
